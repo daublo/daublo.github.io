@@ -1,4 +1,294 @@
-<h1>EQEase Support</h1>
-<p>Bei Fragen zur App EQEase kontaktieren Sie uns bitte unter:</p>
-<p>daubsystems@gmail.com</p>
-<p>Datenschutz: <a href="https://daublo.github.io/eqease_privacy/privacy.html">Hier klicken</a></p>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EQEase - Support / Kontakt</title>
+  <meta name="description" content="Support- und Kontaktseite für die App EQEase.">
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1d2433;
+      --muted: #5f6b7a;
+      --line: #e1e5ee;
+      --accent: #0d6f6b;
+      --accent-soft: #e3f3f1;
+      --max: 980px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #f9fafc 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .wrap {
+      width: min(var(--max), 100% - 2rem);
+      margin: 2rem auto 4rem;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.25rem 1.25rem 1rem;
+      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.35rem, 2.2vw, 2rem);
+      line-height: 1.2;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .switcher {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .switcher button {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.45rem 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .switcher button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    h2 { margin-top: 1.5rem; font-size: 1.12rem; }
+    h3 { margin-top: 1.15rem; font-size: 1rem; }
+    p, ul { margin: 0.5rem 0; }
+    ul { padding-left: 1.1rem; }
+    a { color: var(--accent); }
+
+    .muted { color: var(--muted); }
+    .lang { display: none; }
+    .lang.active { display: block; }
+
+    .footer {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      border: 1px solid rgba(13,111,107,0.15);
+    }
+
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 860px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>EQEase - Support / Contact / Support</h1>
+      <p class="sub">Kontakt- und Supportseite für EQEase. Antworten erfolgen in der Regel innerhalb von 48 Stunden.</p>
+      <div class="switcher" role="tablist" aria-label="Language switcher">
+        <button type="button" data-lang="de" aria-pressed="true">Deutsch</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="fr" aria-pressed="false">Francais</button>
+      </div>
+    </section>
+
+    <!-- DE -->
+    <section class="card lang active" data-lang="de">
+      <p class="pill">Support</p>
+
+      <h2>Kontakt</h2>
+      <p>
+        <strong>Louis Daub</strong><br>
+        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
+      </p>
+
+      <div class="grid">
+        <div>
+          <h2>Häufige Themen</h2>
+          <ul>
+            <li><strong>Login/Account:</strong> Bitte kurze Beschreibung + Screenshot (falls möglich).</li>
+            <li><strong>Abo (Plus):</strong> Bitte Apple-ID-Region + Bestell-/Abo-Status (App Store &gt; Abos) angeben.</li>
+            <li><strong>Fragen/Inhalte:</strong> Bitte Kapitel/Item-ID und Sprache nennen.</li>
+            <li><strong>Werbung (Rewarded):</strong> Bitte Gerät (Modell), iOS-Version, App-Version und Zeitpunkt angeben.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Für eine schnelle Bearbeitung</h2>
+          <ul>
+            <li>App-Version &amp; Build (Einstellungen &gt; Info)</li>
+            <li>Gerät + iOS-Version</li>
+            <li>Schritte zur Reproduktion</li>
+            <li>Optional: Screenshot/Screenrecording</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Rechtliches</h2>
+      <ul>
+        <li>Datenschutzerklärung: <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">öffnen</a></li>
+        <li>Nutzungsbedingungen: <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">öffnen</a></li>
+      </ul>
+
+      <h2>app-ads.txt</h2>
+      <p class="muted">Diese Seite hostet auch die app-ads.txt im Root für Werbenetzwerke.</p>
+    </section>
+
+    <!-- EN -->
+    <section class="card lang" data-lang="en">
+      <p class="pill">Support</p>
+
+      <h2>Contact</h2>
+      <p>
+        <strong>Louis Daub</strong><br>
+        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
+      </p>
+
+      <div class="grid">
+        <div>
+          <h2>Common topics</h2>
+          <ul>
+            <li><strong>Login/Account:</strong> Please describe the issue + attach a screenshot if possible.</li>
+            <li><strong>Subscription (Plus):</strong> Please include your App Store region and subscription status (App Store &gt; Subscriptions).</li>
+            <li><strong>Questions/Content:</strong> Please include chapter/item ID and language.</li>
+            <li><strong>Ads (Rewarded):</strong> Please include device model, iOS version, app version, and timestamp.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>For faster support</h2>
+          <ul>
+            <li>App version &amp; build (Settings &gt; About)</li>
+            <li>Device + iOS version</li>
+            <li>Steps to reproduce</li>
+            <li>Optional: screenshot/screen recording</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Legal</h2>
+      <ul>
+        <li>Privacy policy: <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">open</a></li>
+        <li>Terms: <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">open</a></li>
+      </ul>
+
+      <h2>app-ads.txt</h2>
+      <p class="muted">This domain also hosts the app-ads.txt at the root for ad networks.</p>
+    </section>
+
+    <!-- FR -->
+    <section class="card lang" data-lang="fr">
+      <p class="pill">Support</p>
+
+      <h2>Contact</h2>
+      <p>
+        <strong>Louis Daub</strong><br>
+        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
+      </p>
+
+      <div class="grid">
+        <div>
+          <h2>Sujets fréquents</h2>
+          <ul>
+            <li><strong>Connexion/Compte :</strong> Description + capture d’écran si possible.</li>
+            <li><strong>Abonnement (Plus) :</strong> Région App Store + statut de l’abonnement (App Store &gt; Abonnements).</li>
+            <li><strong>Questions/Contenu :</strong> Indiquer chapitre/ID et la langue.</li>
+            <li><strong>Publicités (récompensées) :</strong> Modèle de l’appareil, version iOS, version de l’app, horodatage.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Pour un traitement rapide</h2>
+          <ul>
+            <li>Version &amp; build (Réglages &gt; À propos)</li>
+            <li>Appareil + version iOS</li>
+            <li>Étapes pour reproduire</li>
+            <li>Optionnel : capture/vidéo</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Juridique</h2>
+      <ul>
+        <li>Politique de confidentialité : <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">ouvrir</a></li>
+        <li>Conditions d’utilisation : <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">ouvrir</a></li>
+      </ul>
+
+      <h2>app-ads.txt</h2>
+      <p class="muted">Ce domaine héberge également le fichier app-ads.txt à la racine pour les réseaux publicitaires.</p>
+    </section>
+
+    <p class="footer">EQEase - Public support page.</p>
+  </main>
+
+  <script>
+    (function () {
+      const buttons = Array.from(document.querySelectorAll('.switcher button'));
+      const sections = Array.from(document.querySelectorAll('.lang'));
+
+      function setLanguage(lang) {
+        sections.forEach((section) => {
+          section.classList.toggle('active', section.dataset.lang === lang);
+        });
+        buttons.forEach((button) => {
+          button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+        });
+        document.documentElement.lang = lang;
+        const url = new URL(window.location.href);
+        url.searchParams.set('lang', lang);
+        window.history.replaceState({}, '', url.toString());
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener('click', () => setLanguage(button.dataset.lang));
+      });
+
+      const fromQuery = new URLSearchParams(window.location.search).get('lang');
+      const browserLang = (navigator.language || 'de').slice(0, 2).toLowerCase();
+      const initial = ['de', 'en', 'fr'].includes(fromQuery)
+        ? fromQuery
+        : (['de', 'en', 'fr'].includes(browserLang) ? browserLang : 'de');
+      setLanguage(initial);
+    })();
+  </script>
+</body>
+</html>
