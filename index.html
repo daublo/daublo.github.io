@@ -1,294 +1,517 @@
 <!doctype html>
 <html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EQEase - Support / Kontakt</title>
-  <meta name="description" content="Support- und Kontaktseite für die App EQEase.">
-  <style>
-    :root {
-      --bg: #f6f7fb;
-      --card: #ffffff;
-      --text: #1d2433;
-      --muted: #5f6b7a;
-      --line: #e1e5ee;
-      --accent: #0d6f6b;
-      --accent-soft: #e3f3f1;
-      --max: 980px;
-    }
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EQEase - Die Lernapp für die EQE</title>
+    <meta
+      name="description"
+      content="EQEase ist die iPhone-App für fokussierte EQE-Vorbereitung: Lernpfad, Recherchequellen, Review-Logik, Streaks und Weekly Arena in einer App."
+    />
+    <meta name="theme-color" content="#f3ece4" />
+    <meta property="og:title" content="EQEase - Die Lernapp für die EQE" />
+    <meta
+      property="og:description"
+      content="Lernpfad, Recherchequellen, Fortschrittslogik und soziale Motivation für die EQE in einer klaren iPhone-App."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./screen/app-store-iphone-65-03.png" />
+    <link rel="alternate" hreflang="de" href="./index.html" />
+    <link rel="alternate" hreflang="en" href="./en.html" />
+    <link rel="alternate" hreflang="fr" href="./fr.html" />
+    <link rel="alternate" hreflang="x-default" href="./index.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./marketing.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="EQEase Startseite">
+          <img
+            src="./assets/app-icon.png"
+            alt="EQEase App Icon"
+            width="44"
+            height="44"
+          />
+          <span class="brand__wordmark">EQEase</span>
+        </a>
 
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: linear-gradient(180deg, #f9fafc 0%, var(--bg) 100%);
-      color: var(--text);
-      line-height: 1.55;
-    }
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="#funktionen">Funktionen</a>
+          <a href="#ablauf">Ablauf</a>
+          <a href="#zugang">Zugang</a>
+          <a href="#faq">FAQ</a>
+        </nav>
 
-    .wrap {
-      width: min(var(--max), 100% - 2rem);
-      margin: 2rem auto 4rem;
-    }
+        <div class="site-header__actions">
+          <nav class="lang-switch" aria-label="Sprachauswahl">
+            <a class="lang-switch__link" href="./index.html" aria-current="page"
+              >DE</a
+            >
+            <a class="lang-switch__link" href="./en.html">EN</a>
+            <a class="lang-switch__link" href="./fr.html">FR</a>
+          </nav>
 
-    .hero {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem 1.25rem 1rem;
-      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
-    }
+          <a
+            class="button button--ghost"
+            href="https://apps.apple.com/app/id6759179734"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Im App Store
+          </a>
+        </div>
+      </header>
 
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(1.35rem, 2.2vw, 2rem);
-      line-height: 1.2;
-    }
+      <main id="top">
+        <section class="hero">
+          <div class="hero__content">
+            <p class="eyebrow">EQE Training für iPhone</p>
+            <h1>Aus täglichem Lernen wird eine belastbare Exam-Routine.</h1>
+            <p class="hero__lead">
+              EQEase verbindet Lernpfad, Wiederholungslogik, Recherchequellen
+              und soziale Motivation in einer App. Das Ziel ist nicht mehr Stoff
+              auf einmal, sondern eine Lernroutine, die über Wochen und Monate
+              trägt.
+            </p>
 
-    .sub {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+            <div class="hero__actions">
+              <a
+                class="button button--primary"
+                href="https://apps.apple.com/app/id6759179734"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                App im Store ansehen
+              </a>
+              <a class="button button--secondary" href="#funktionen"
+                >Funktionen ansehen</a
+              >
+            </div>
 
-    .switcher {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-top: 1rem;
-    }
+            <div class="hero__availability">
+              <strong>Aktuell live:</strong> Lerninhalte für EQE F.
+              <span
+                >M1 bis M4 sind bereits angelegt und werden schrittweise
+                erweitert.</span
+              >
+            </div>
 
-    .switcher button {
-      border: 1px solid var(--line);
-      background: #fff;
-      color: var(--text);
-      border-radius: 999px;
-      padding: 0.45rem 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
+            <ul class="hero__meta" aria-label="Produktfakten">
+              <li>Deutsch, Englisch und Französisch in einer App</li>
+              <li>
+                Direkte Research Links zu EPÜ, Richtlinien, PCT und Gebühren
+              </li>
+              <li>Optionales Plus-Abo für unbegrenzte Lernenergie</li>
+            </ul>
 
-    .switcher button[aria-pressed="true"] {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
+            <div class="hero__signal-grid">
+              <article class="signal-card">
+                <span class="signal-card__label">Prüfungsmodus</span>
+                <strong>40 gemischte Fragen</strong>
+                <p>
+                  Am Ende des Pfads trainierst du eine reale Prüfungssituation
+                  quer über Themen.
+                </p>
+              </article>
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem;
-      margin-top: 1rem;
-    }
+              <article class="signal-card">
+                <span class="signal-card__label">Recherche</span>
+                <strong>Quellen direkt an der Frage</strong>
+                <p>
+                  Relevante Gesetze und Richtlinien sind nicht ausgelagert,
+                  sondern direkt im Flow erreichbar.
+                </p>
+              </article>
 
-    h2 { margin-top: 1.5rem; font-size: 1.12rem; }
-    h3 { margin-top: 1.15rem; font-size: 1rem; }
-    p, ul { margin: 0.5rem 0; }
-    ul { padding-left: 1.1rem; }
-    a { color: var(--accent); }
+              <article class="signal-card">
+                <span class="signal-card__label">Rhythmus</span>
+                <strong>Weekly Arena, Duelle, Quests</strong>
+                <p>
+                  Wettbewerb wird dort eingesetzt, wo er die Routine stützt und
+                  nicht vom Stoff ablenkt.
+                </p>
+              </article>
+            </div>
+          </div>
 
-    .muted { color: var(--muted); }
-    .lang { display: none; }
-    .lang.active { display: block; }
+          <div class="hero__stage" aria-label="App Einblicke">
+            <div class="hero-ribbon hero-ribbon--one"></div>
+            <div class="hero-ribbon hero-ribbon--two"></div>
+            <div class="hero-ribbon hero-ribbon--three"></div>
 
-    .footer {
-      margin-top: 1rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
+            <div class="stage-note stage-note--upper">
+              <span class="stage-note__kicker">Recherche</span>
+              <strong>EPÜ, Richtlinien, PCT, Gebühren</strong>
+            </div>
 
-    .pill {
-      display: inline-block;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.85rem;
-      border: 1px solid rgba(13,111,107,0.15);
-    }
+            <div class="stage-note stage-note--lower">
+              <span class="stage-note__kicker">Soziale Ebene</span>
+              <strong>Arena, Direktduelle und gemeinsame Quests</strong>
+            </div>
 
-    .grid {
-      display: grid;
-      gap: 1rem;
-      grid-template-columns: 1fr;
-    }
-    @media (min-width: 860px) {
-      .grid { grid-template-columns: 1fr 1fr; }
-    }
-  </style>
-</head>
-<body>
-  <main class="wrap">
-    <section class="hero">
-      <h1>EQEase - Support / Contact / Support</h1>
-      <p class="sub">Kontakt- und Supportseite für EQEase. Antworten erfolgen in der Regel innerhalb von 48 Stunden.</p>
-      <div class="switcher" role="tablist" aria-label="Language switcher">
-        <button type="button" data-lang="de" aria-pressed="true">Deutsch</button>
-        <button type="button" data-lang="en" aria-pressed="false">English</button>
-        <button type="button" data-lang="fr" aria-pressed="false">Francais</button>
-      </div>
-    </section>
+            <figure class="phone phone--left">
+              <img
+                src="./screen/app-store-iphone-65-01.png"
+                alt="EQEase Arena Rangliste auf dem iPhone"
+                width="1242"
+                height="2688"
+              />
+            </figure>
 
-    <!-- DE -->
-    <section class="card lang active" data-lang="de">
-      <p class="pill">Support</p>
+            <figure class="phone phone--main">
+              <img
+                src="./screen/app-store-iphone-65-03.png"
+                alt="EQEase Home Screen mit Fortschritt je Prüfung"
+                width="1242"
+                height="2688"
+              />
+            </figure>
 
-      <h2>Kontakt</h2>
-      <p>
-        <strong>Louis Daub</strong><br>
-        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
-      </p>
+            <figure class="phone phone--right">
+              <img
+                src="./screen/app-store-iphone-65-02.png"
+                alt="EQEase Direktes Duell und Gemeinsame Quest auf dem iPhone"
+                width="1242"
+                height="2688"
+              />
+            </figure>
+          </div>
+        </section>
 
-      <div class="grid">
-        <div>
-          <h2>Häufige Themen</h2>
-          <ul>
-            <li><strong>Login/Account:</strong> Bitte kurze Beschreibung + Screenshot (falls möglich).</li>
-            <li><strong>Abo (Plus):</strong> Bitte Apple-ID-Region + Bestell-/Abo-Status (App Store &gt; Abos) angeben.</li>
-            <li><strong>Fragen/Inhalte:</strong> Bitte Kapitel/Item-ID und Sprache nennen.</li>
-            <li><strong>Werbung (Rewarded):</strong> Bitte Gerät (Modell), iOS-Version, App-Version und Zeitpunkt angeben.</li>
-          </ul>
+        <section class="section" id="funktionen">
+          <div class="section-head">
+            <p class="eyebrow">Warum die App funktioniert</p>
+            <h2>
+              EQEase ist als Lernsystem gebaut, nicht als lose Sammlung von
+              Fragen.
+            </h2>
+            <p>
+              Die App kombiniert Stoffstruktur, Wiederholung und Motivation in
+              einer Oberfläche, die klar bleibt. Das ist der Unterschied
+              zwischen gelegentlichem Üben und einem Rhythmus, den man
+              tatsächlich durchhält.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card feature-card--wide">
+              <div class="feature-copy">
+                <span class="feature-tag">Lernpfad</span>
+                <h3>Ein Pfad, der sich nach Lernen anfühlt.</h3>
+                <p>
+                  Von Multiple Choice bis Fallfrage: EQEase hält die Fragetypen
+                  bewusst gemischt, damit Training nicht auf reines Anklicken
+                  schrumpft. Kapitel bauen aufeinander auf, während Fortschritt,
+                  XP und Review-Zustände sichtbar bleiben.
+                </p>
+                <ul class="feature-list">
+                  <li>
+                    Gemischte Fragetypen statt eindimensionaler Drill-Loops
+                  </li>
+                  <li>40-Fragen-Exam als Abschluss eines Pfads</li>
+                  <li>
+                    Fokus auf tägliche Weiterarbeit statt einmaligen
+                    Intensivtagen
+                  </li>
+                </ul>
+              </div>
+              <div class="art-shell art-shell--warm">
+                <img
+                  src="./assets/onboarding-learnflow.png"
+                  alt="Illustration verschiedener EQEase Frageformate"
+                  width="1024"
+                  height="768"
+                />
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-tag">Recherche</span>
+              <h3>Rechtsquellen direkt an der Aufgabe.</h3>
+              <p>
+                EQEase trainiert nicht nur Antworten, sondern auch den Umgang
+                mit den Materialien der echten Prüfung. Zu Fragen lassen sich
+                EPÜ, EPÜ-Richtlinien, PCT, PCT-EPA-Richtlinien und
+                Gebührenhinweise direkt aufrufen.
+              </p>
+              <div class="art-shell art-shell--paper">
+                <img
+                  src="./assets/onboarding-research.png"
+                  alt="Illustration der EQEase Recherchefunktion"
+                  width="1024"
+                  height="768"
+                />
+              </div>
+            </article>
+
+            <article class="feature-card feature-card--medium">
+              <span class="feature-tag">Fortschritt</span>
+              <h3>Du siehst, was sitzt. Und was fällig ist.</h3>
+              <p>
+                Review-Zustände, Fortschrittsbalken, XP, Ranks und Streaks
+                machen sichtbar, wo du sicher bist und wo Arbeit wartet. Die App
+                priorisiert nicht nur Inhalt, sondern auch Momentum.
+              </p>
+              <div class="metric-stack" aria-hidden="true">
+                <div class="metric-chip">
+                  <span>Fokus</span>
+                  <strong>Zur Wiederholung fällig</strong>
+                </div>
+                <div class="metric-chip">
+                  <span>Motivation</span>
+                  <strong>XP + Ranks + Streak</strong>
+                </div>
+                <div class="metric-bars">
+                  <div class="metric-bars__row">
+                    <span>Sicher</span>
+                    <div><i class="is-green" style="width: 58%"></i></div>
+                  </div>
+                  <div class="metric-bars__row">
+                    <span>Wiederholen</span>
+                    <div><i class="is-yellow" style="width: 27%"></i></div>
+                  </div>
+                  <div class="metric-bars__row">
+                    <span>Offen</span>
+                    <div><i class="is-red" style="width: 15%"></i></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="feature-card feature-card--accent feature-card--wide-accent"
+            >
+              <span class="feature-tag">Arena</span>
+              <h3>Wettbewerb, wenn er wirklich hilft.</h3>
+              <p>
+                Weekly Arena, Direktduelle und Shared Quests geben dem
+                Lernalltag Spannung. Die sozialen Elemente setzen auf
+                Regelmäßigkeit und freundlichen Druck, nicht auf Ablenkung.
+              </p>
+              <div class="art-shell art-shell--gradient">
+                <img
+                  src="./assets/mascot-social.png"
+                  alt="EQEase Figuren für soziale Funktionen"
+                  width="502"
+                  height="334"
+                />
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--soft" id="ablauf">
+          <div class="section-head">
+            <p class="eyebrow">Ablauf</p>
+            <h2>So begleitet EQEase deinen Lernalltag.</h2>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="process-card__step">01</span>
+              <h3>Profil anlegen</h3>
+              <p>
+                Du wählst dein Exam, legst dein Profil an und startest mit einem
+                klaren Einstieg statt leerer Oberfläche.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-card__step">02</span>
+              <h3>Kapitel für Kapitel lernen</h3>
+              <p>
+                Der Lernpfad führt durch Fragen, Fallmuster und Wiederholung,
+                während Fortschritt und XP sichtbar bleiben.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-card__step">03</span>
+              <h3>Antworten recherchieren und absichern</h3>
+              <p>
+                Direkte Quellenlinks helfen dabei, Antworten nicht nur auswendig
+                zu lernen, sondern systematisch zu begründen.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-card__step">04</span>
+              <h3>Routine verteidigen</h3>
+              <p>
+                Streaks, Weekly Arena und Quests machen es leichter, auch an
+                zäheren Tagen weiterzumachen.
+              </p>
+            </article>
+          </div>
+
+          <aside class="status-callout">
+            <strong>Inhaltlicher Stand:</strong>
+            <span
+              >Der F-Pfad ist verfügbar. M1 bis M4 werden vorbereitet und folgen
+              stufenweise.</span
+            >
+          </aside>
+        </section>
+
+        <section class="section section--split">
+          <div class="split-copy">
+            <p class="eyebrow">Klarer Fortschritt</p>
+            <h2>Ein Interface, das Lernen sichtbar macht.</h2>
+            <p>
+              Gute Lernsoftware spart nicht nur Zeit, sie spart mentale Reibung.
+              EQEase macht den nächsten sinnvollen Schritt sichtbar: was offen
+              ist, was wiederholt werden sollte und wo du im Vergleich zur
+              Vorwoche stehst.
+            </p>
+            <ul class="feature-list">
+              <li>Fortschritt je Exam auf einen Blick</li>
+              <li>
+                XP, Level und Streak als motivierende, aber lesbare Signale
+              </li>
+              <li>
+                Soziale Wettkampfansicht für Wochenvergleich, Duelle und Quests
+              </li>
+            </ul>
+          </div>
+
+          <div class="split-visual">
+            <figure class="phone phone--inline phone--inline-main">
+              <img
+                src="./screen/app-store-iphone-65-03.png"
+                alt="EQEase Home Ansicht mit Lernfortschritt"
+                width="1242"
+                height="2688"
+              />
+            </figure>
+            <figure class="phone phone--inline phone--inline-secondary">
+              <img
+                src="./screen/app-store-iphone-65-02.png"
+                alt="EQEase Arena Ansicht mit Duell und Quest"
+                width="1242"
+                height="2688"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="zugang">
+          <div class="section-head">
+            <p class="eyebrow">Zugang</p>
+            <h2>Kostenlos starten. Optional auf Plus erweitern.</h2>
+            <p>
+              Die App lässt sich ohne Abo nutzen. Für Nutzerinnen und Nutzer,
+              die ohne Begrenzung lernen möchten, gibt es EQEase Plus mit
+              unbegrenzter Lernenergie.
+            </p>
+          </div>
+
+          <div class="tier-grid">
+            <article class="tier-card">
+              <span class="tier-card__eyebrow">Kostenlos</span>
+              <h3>Ein sauberer Einstieg ohne Kaufdruck.</h3>
+              <p>
+                EQEase kann kostenlos genutzt werden. Das Batterie-System
+                begrenzt Sessions, erfolgreiche Levels geben Energie zurück und
+                im Shop sind kostenlose Top-ups möglich.
+              </p>
+              <ul class="feature-list">
+                <li>Kostenlos loslegen und den Lernpfad ausprobieren</li>
+                <li>Research Links und Fortschrittsansicht direkt dabei</li>
+                <li>Kostenlose Aufladungen im Shop verfügbar</li>
+              </ul>
+            </article>
+
+            <article class="tier-card tier-card--premium">
+              <span class="tier-card__eyebrow">EQEase Plus</span>
+              <h3>Unbegrenzte Lernenergie für kontinuierliches Training.</h3>
+              <p>
+                Plus ist das monatliche App-Store-Abo für Nutzerinnen und
+                Nutzer, die ohne Session-Grenzen lernen möchten. Preis und
+                Währung werden im App Store regional angezeigt.
+              </p>
+              <ul class="feature-list">
+                <li>Unbegrenzte Charges statt Batterielimit</li>
+                <li>Monatliches Auto-Renew-Abo via Apple</li>
+                <li>Restore-Kauf in der App vorgesehen</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--faq" id="faq">
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2>Die wichtigsten Punkte auf einen Blick.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Für welche EQE-Teile gibt es bereits Inhalte?</summary>
+              <p>
+                Aktuell ist der F-Lernpfad verfügbar. M1 bis M4 sind im Aufbau
+                und werden später ergänzt.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Welche Sprachen unterstützt die App?</summary>
+              <p>Deutsch, Englisch und Französisch sind in der App angelegt.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Welche Quellen lassen sich aus der App heraus öffnen?
+              </summary>
+              <p>
+                Je nach Frage sind EPÜ, EPÜ-Richtlinien, PCT,
+                PCT-EPA-Richtlinien und Gebührenhinweise verlinkt.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Brauche ich ein Abo?</summary>
+              <p>
+                Nein. EQEase ist kostenlos nutzbar. EQEase Plus ist eine
+                optionale Erweiterung für unbegrenzte Lernenergie.
+              </p>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <img src="./assets/app-icon.png" alt="" width="40" height="40" />
+          <div>
+            <strong>EQEase</strong>
+            <p>
+              Die Lernapp für strukturierte EQE-Vorbereitung auf dem iPhone.
+            </p>
+          </div>
         </div>
 
-        <div>
-          <h2>Für eine schnelle Bearbeitung</h2>
-          <ul>
-            <li>App-Version &amp; Build (Einstellungen &gt; Info)</li>
-            <li>Gerät + iOS-Version</li>
-            <li>Schritte zur Reproduktion</li>
-            <li>Optional: Screenshot/Screenrecording</li>
-          </ul>
-        </div>
-      </div>
-
-      <h2>Rechtliches</h2>
-      <ul>
-        <li>Datenschutzerklärung: <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">öffnen</a></li>
-        <li>Nutzungsbedingungen: <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">öffnen</a></li>
-      </ul>
-
-      <h2>app-ads.txt</h2>
-      <p class="muted">Diese Seite hostet auch die app-ads.txt im Root für Werbenetzwerke.</p>
-    </section>
-
-    <!-- EN -->
-    <section class="card lang" data-lang="en">
-      <p class="pill">Support</p>
-
-      <h2>Contact</h2>
-      <p>
-        <strong>Louis Daub</strong><br>
-        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
-      </p>
-
-      <div class="grid">
-        <div>
-          <h2>Common topics</h2>
-          <ul>
-            <li><strong>Login/Account:</strong> Please describe the issue + attach a screenshot if possible.</li>
-            <li><strong>Subscription (Plus):</strong> Please include your App Store region and subscription status (App Store &gt; Subscriptions).</li>
-            <li><strong>Questions/Content:</strong> Please include chapter/item ID and language.</li>
-            <li><strong>Ads (Rewarded):</strong> Please include device model, iOS version, app version, and timestamp.</li>
-          </ul>
+        <div class="site-footer__links">
+          <a
+            href="https://apps.apple.com/app/id6759179734"
+            target="_blank"
+            rel="noopener noreferrer"
+            >App Store</a
+          >
+          <a href="./privacy.html">Datenschutz</a>
+          <a href="./terms.html">Nutzungsbedingungen</a>
+          <a href="mailto:daubsystems@gmail.com">Kontakt</a>
         </div>
 
-        <div>
-          <h2>For faster support</h2>
-          <ul>
-            <li>App version &amp; build (Settings &gt; About)</li>
-            <li>Device + iOS version</li>
-            <li>Steps to reproduce</li>
-            <li>Optional: screenshot/screen recording</li>
-          </ul>
-        </div>
-      </div>
-
-      <h2>Legal</h2>
-      <ul>
-        <li>Privacy policy: <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">open</a></li>
-        <li>Terms: <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">open</a></li>
-      </ul>
-
-      <h2>app-ads.txt</h2>
-      <p class="muted">This domain also hosts the app-ads.txt at the root for ad networks.</p>
-    </section>
-
-    <!-- FR -->
-    <section class="card lang" data-lang="fr">
-      <p class="pill">Support</p>
-
-      <h2>Contact</h2>
-      <p>
-        <strong>Louis Daub</strong><br>
-        <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>
-      </p>
-
-      <div class="grid">
-        <div>
-          <h2>Sujets fréquents</h2>
-          <ul>
-            <li><strong>Connexion/Compte :</strong> Description + capture d’écran si possible.</li>
-            <li><strong>Abonnement (Plus) :</strong> Région App Store + statut de l’abonnement (App Store &gt; Abonnements).</li>
-            <li><strong>Questions/Contenu :</strong> Indiquer chapitre/ID et la langue.</li>
-            <li><strong>Publicités (récompensées) :</strong> Modèle de l’appareil, version iOS, version de l’app, horodatage.</li>
-          </ul>
-        </div>
-
-        <div>
-          <h2>Pour un traitement rapide</h2>
-          <ul>
-            <li>Version &amp; build (Réglages &gt; À propos)</li>
-            <li>Appareil + version iOS</li>
-            <li>Étapes pour reproduire</li>
-            <li>Optionnel : capture/vidéo</li>
-          </ul>
-        </div>
-      </div>
-
-      <h2>Juridique</h2>
-      <ul>
-        <li>Politique de confidentialité : <a href="https://daublo.github.io/eqease_privacy/privacy.html" target="_blank" rel="noopener noreferrer">ouvrir</a></li>
-        <li>Conditions d’utilisation : <a href="https://daublo.github.io/eqease_privacy/terms.html" target="_blank" rel="noopener noreferrer">ouvrir</a></li>
-      </ul>
-
-      <h2>app-ads.txt</h2>
-      <p class="muted">Ce domaine héberge également le fichier app-ads.txt à la racine pour les réseaux publicitaires.</p>
-    </section>
-
-    <p class="footer">EQEase - Public support page.</p>
-  </main>
-
-  <script>
-    (function () {
-      const buttons = Array.from(document.querySelectorAll('.switcher button'));
-      const sections = Array.from(document.querySelectorAll('.lang'));
-
-      function setLanguage(lang) {
-        sections.forEach((section) => {
-          section.classList.toggle('active', section.dataset.lang === lang);
-        });
-        buttons.forEach((button) => {
-          button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
-        });
-        document.documentElement.lang = lang;
-        const url = new URL(window.location.href);
-        url.searchParams.set('lang', lang);
-        window.history.replaceState({}, '', url.toString());
-      }
-
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => setLanguage(button.dataset.lang));
-      });
-
-      const fromQuery = new URLSearchParams(window.location.search).get('lang');
-      const browserLang = (navigator.language || 'de').slice(0, 2).toLowerCase();
-      const initial = ['de', 'en', 'fr'].includes(fromQuery)
-        ? fromQuery
-        : (['de', 'en', 'fr'].includes(browserLang) ? browserLang : 'de');
-      setLanguage(initial);
-    })();
-  </script>
-</body>
+        <p class="site-footer__note">
+          EQEase ist ein Lernwerkzeug und ersetzt keine Rechtsberatung.
+        </p>
+      </footer>
+    </div>
+  </body>
 </html>
